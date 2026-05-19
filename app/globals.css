@@ -1,26 +1,159 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+@theme {
+  /* ── Fonts ── */
+  --font-inter: "Inter", sans-serif;
+  --font-playfair: "Playfair Display", serif;
+
+  /* ── Brand Colors ── */
+  --color-brand-50:  #f0f4ff;
+  --color-brand-100: #dde6ff;
+  --color-brand-200: #c0ceff;
+  --color-brand-300: #93aaff;
+  --color-brand-400: #6480ff;
+  --color-brand-500: #3d56f0;   /* primary */
+  --color-brand-600: #2d3fd4;
+  --color-brand-700: #2330a8;
+  --color-brand-800: #1e2880;
+  --color-brand-900: #1a2363;
+
+  /* ── Neutral (for text, borders, backgrounds) ── */
+  --color-neutral-50:  #fafafa;
+  --color-neutral-100: #f5f5f5;
+  --color-neutral-200: #e5e5e5;
+  --color-neutral-300: #d4d4d4;
+  --color-neutral-400: #a3a3a3;
+  --color-neutral-500: #737373;
+  --color-neutral-600: #525252;
+  --color-neutral-700: #404040;
+  --color-neutral-800: #262626;
+  --color-neutral-900: #171717;
+  --color-neutral-950: #0a0a0a;
+
+  /* ── Accent (for tags, highlights, badges) ── */
+  --color-accent-50:  #fdf4ff;
+  --color-accent-100: #fae8ff;
+  --color-accent-200: #f3c6fe;
+  --color-accent-300: #e879f9;
+  --color-accent-400: #d946ef;
+  --color-accent-500: #a21caf;  /* primary accent */
+
+  /* ── Semantic ── */
+  --color-success: #16a34a;
+  --color-warning: #d97706;
+  --color-danger:  #dc2626;
+
+  /* ── Radius ── */
+  --radius-sm:  4px;
+  --radius-md:  8px;
+  --radius-lg:  12px;
+  --radius-xl:  16px;
+  --radius-2xl: 24px;
+  --radius-full: 9999px;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
+/* ── Base ── */
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+  body {
+    font-family: var(--font-inter);
+    background-color: var(--color-neutral-50);
+    color: var(--color-neutral-900);
+  }
+
+  h1, h2, h3 {
+    font-family: var(--font-playfair);
+    font-weight: 700;
+    letter-spacing: -0.02em;
+  }
+
+  /* Dark mode body */
+  @media (prefers-color-scheme: dark) {
+    body {
+      background-color: var(--color-neutral-950);
+      color: var(--color-neutral-100);
+    }
   }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+/* ── Reusable Button Classes ── */
+@layer components {
+
+  /* Primary — solid dark */
+  .btn-primary {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0.625rem 1.25rem;
+    background-color: var(--color-neutral-900);
+    color: #fff;
+    font-size: 0.875rem;
+    font-weight: 500;
+    border-radius: var(--radius-lg);
+    border: 1px solid transparent;
+    transition: background-color 0.2s, transform 0.1s;
+    cursor: pointer;
+    text-decoration: none;
+  }
+  .btn-primary:hover  { background-color: var(--color-neutral-700); }
+  .btn-primary:active { transform: scale(0.98); }
+
+  /* Secondary — outlined */
+  .btn-secondary {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0.625rem 1.25rem;
+    background-color: transparent;
+    color: var(--color-neutral-700);
+    font-size: 0.875rem;
+    font-weight: 500;
+    border-radius: var(--radius-lg);
+    border: 1px solid var(--color-neutral-300);
+    transition: border-color 0.2s, color 0.2s, transform 0.1s;
+    cursor: pointer;
+    text-decoration: none;
+  }
+  .btn-secondary:hover  { border-color: var(--color-neutral-500); color: var(--color-neutral-900); }
+  .btn-secondary:active { transform: scale(0.98); }
+
+  /* Brand — colored */
+  .btn-brand {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0.625rem 1.25rem;
+    background-color: var(--color-brand-500);
+    color: #fff;
+    font-size: 0.875rem;
+    font-weight: 500;
+    border-radius: var(--radius-lg);
+    border: 1px solid transparent;
+    transition: background-color 0.2s, transform 0.1s;
+    cursor: pointer;
+    text-decoration: none;
+  }
+  .btn-brand:hover  { background-color: var(--color-brand-600); }
+  .btn-brand:active { transform: scale(0.98); }
+
+  /* Ghost — minimal */
+  .btn-ghost {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0.625rem 1.25rem;
+    background-color: transparent;
+    color: var(--color-neutral-500);
+    font-size: 0.875rem;
+    font-weight: 500;
+    border-radius: var(--radius-lg);
+    border: 1px solid transparent;
+    transition: background-color 0.2s, color 0.2s;
+    cursor: pointer;
+    text-decoration: none;
+  }
+  .btn-ghost:hover { background-color: var(--color-neutral-100); color: var(--color-neutral-900); }
 }
