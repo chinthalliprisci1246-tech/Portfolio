@@ -14,11 +14,11 @@ export default function Navbar() {
   const [open, setOpen] = useState(false);
 
   return (
-    <header className="ficed top-0 left-0 right-0 z-50 bg-white/80 backdrop-blur-sm border-b border-neutral-100 dark:bg-neutral-950/80 dark:border-neutral-800">
+    <header className="ficed top-0 left-0 right-0 z-50 bg-white/80 backdrop-blur-sm border-b border-neutral-100 dark:bg-neutral-950/80 dark:border-neutral-800 sticky">
       <nav className="max-w-5xl mx-auto px-6 h-16 flex items-center justify-between">
 
         {/* Logo / Name */}
-        <Link href="/" className="font-semibold text-lg tracking-tight text-neutral-900 dark:text-white">
+        <Link href="#/" className="font-semibold text-lg tracking-tight text-neutral-900 dark:text-white">
           {meta.name}
         </Link>
 
