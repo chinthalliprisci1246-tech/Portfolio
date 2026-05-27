@@ -21,7 +21,7 @@ export const projects = [
     id: "project-1",
     title: "Ecommerce",
     description:
-      "Headless e-commerce starter with Stripe payments, inventory management, and an admin panel. Fully type-safe end to end.",
+      "Headless e-commerce starter with Razor payments, inventory management, and an admin panel. Fully type-safe end to end.",
     stack: ["Next.js", "TypeScript", "Tailwind", "Sanity CMS"],
     href: "https://github.com/chinthalliprisci1246-tech/Ecomerce_main.git",
     live: "https://ecomerce-main-one.vercel.app",
@@ -35,7 +35,7 @@ export const projects = [
     stack: ["React", "gsap", "three.js", "Tailwind"],
     href: "https://github.com/chinthalliprisci1246-tech/3D-website.git",
     live: "https://3-d-website-psi.vercel.app",
-    featured: true,
+    featured: false,
   },
   {
     id: "project-3",
@@ -45,7 +45,7 @@ export const projects = [
     stack: ["Next.js","TypeScript"],
     href: "",
     live: "",
-    featured: true,
+    featured: false,
   },
 ];
 
@@ -53,7 +53,7 @@ export const projects = [
 export const skills = [
   {
     category: "Frontend",
-    items: ["React", "Next.js", "TypeScript", "Tailwind CSS", "Framer Motion"],
+    items: ["React", "Next.js", "TypeScript", "Tailwind CSS", "API ROUTES-BACKEND"],
   },
   {
     category: "Tooling",
@@ -68,12 +68,12 @@ export const skills = [
 // ── About ──────────────────────────────────────────────────────────────────────
 export const about = {
   bio: [
-    "I'm a next.js developer based in Rajamundry, India. I love building products that are fast, accessible, and easy to use — from the database all the way to the UI.",
-    "When I'm not coding, you'll find me exploring open-source projects, writing about web development, or tinkering with new technologies.",
+    "I'm a self-taught Next.js developer based in Rajamahendravaram, Andhra Pradesh. My path wasn't straight — I started as a JEE aspirant, faced serious family and financial challenges, and taught myself modern web development from scratch during that time.",
+    "No coaching. No college lab. Just real projects built with real integrations — Razorpay payments, Sanity CMS, Three.js 3D rendering — all deployed and live. I'm currently pursuing my degree, but I'm not waiting for a certificate to start contributing.",
   ],
   highlights: [
-    
-    "Open source contributor",
-    "CS graduate from XYZ University",
+    "Self-taught — Next.js, TypeScript, Tailwind, Three.js",
+    "Built real-world projects with live payments & CMS",
+    "Available for junior frontend roles",
   ],
 };
