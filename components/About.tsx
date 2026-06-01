@@ -47,7 +47,7 @@ export default function About() {
           <div className="flex justify-center md:justify-end">
             <div className="relative w-64 h-64 rounded-2xl overflow-hidden bg-neutral-100 dark:bg-neutral-800">
               <Image
-                src="/avatar.jpg"
+                src="/profile.jpg"
                 alt="Krishna"
                 fill
                 className="object-cover"

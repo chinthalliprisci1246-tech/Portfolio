@@ -4,15 +4,14 @@ export const meta = {
   role: "next.js Developer",
   tagline: "Building fast, accessible, and delightful web experiences.",
   email: "chinthalliprisci1246@gmail.com",
-  location: "Rajamundry, India",
+  location: "Hyderabad, India",
   availableForWork: true,
 };
 
 // ── Social Links ───────────────────────────────────────────────────────────────
 export const socialLinks = [
-  { label: "GitHub",   href: "https://github.com/chinthalliprisci1246-tech" },
+  { label: "GitHub",   href: "https://github.com/chinthalliprisci1246-tech"  },
   { label: "LinkedIn", href: "https://www.linkedin.com/in/hey-im-dk-1b1a27372" },
-  { label: "Twitter",  href: "https://twitter.com/yourusername" },
 ];
 
 // ── Projects ───────────────────────────────────────────────────────────────────
@@ -52,17 +51,10 @@ export const projects = [
 // ── Skills ─────────────────────────────────────────────────────────────────────
 export const skills = [
   {
-    category: "Frontend",
+    category: "Frontend & combined full stack0",
     items: ["React", "Next.js", "TypeScript", "Tailwind CSS", "API ROUTES-BACKEND"],
   },
-  {
-    category: "Tooling",
-    items: ["GitHub", "Vite", "Vercel"],
-  },
-  {
-    category: "Currently Learning",
-    items: ["node.js", "Express", "postgresql"],
-  },
+  
 ];
 
 // ── About ──────────────────────────────────────────────────────────────────────
